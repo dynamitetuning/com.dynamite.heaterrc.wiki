@@ -1,6 +1,8 @@
 # Initial Setup - Config Tab
 Before you can start to use this application, please enter a valid phone number in the Config tab. 
 The Config Tab contains several editable text fields, where you can customize the commands that are sent to the defined phone number. The default values work great for Eberspächer auxiliary heating systems.
+## Permissions
+Be aware, that the app can only work properly if it has all the requested permissions. If you notice a malfunction of the app, please go to the app permission settings of your phone and verify that the permissions are granted for this app.
 
 # Home Tab
 By pressing the command buttons in the Home tab, a message with the configured text is sent to the stored phone number. 
